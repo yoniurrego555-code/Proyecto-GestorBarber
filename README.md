@@ -34,7 +34,7 @@ Registro de ventas.
 
 Generación de reportes.
 
-🛠️ Tecnologías
+# Tecnologías
 
 Las tecnologías previstas para el desarrollo son:
 
