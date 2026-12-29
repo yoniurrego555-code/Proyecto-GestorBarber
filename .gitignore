@@ -1,0 +1,38 @@
+# Dependencias de Node.js
+node_modules/
+
+# Variables de entorno y credenciales
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+*credentials*.json
+*secrets*.json
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Archivos temporales, caché y exportaciones con posibles datos personales
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.csv
+*.xlsx
+*.xls
+*.dump
+*.sql.gz
+
+# Colecciones/entornos locales con posibles tokens
+.postman/
+postman/environments/
+
+# Editores / IDEs
+.vscode/
+.idea/
